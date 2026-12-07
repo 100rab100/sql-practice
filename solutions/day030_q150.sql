@@ -8,3 +8,4 @@ SELECT DAYNAME(order_date) AS day_name,
 FROM   orders
 GROUP BY WEEKDAY(order_date), DAYNAME(order_date)
 ORDER BY WEEKDAY(order_date);
+

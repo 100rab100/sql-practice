@@ -1,5 +1,6 @@
 -- Day 30 | Q150: Count the orders placed on each day of the week.
--- Topic: GROUP BY with dates | Database: MySQL
+-- Topic: GROUP BY with dates | Database: 
+
 
 SELECT DAYNAME(order_date) AS day_name,
        COUNT(*)            AS order_count

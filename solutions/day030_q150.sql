@@ -2,6 +2,7 @@
 -- Topic: GROUP BY with dates | Database: 
 
 
+
 SELECT DAYNAME(order_date) AS day_name,
        COUNT(*)            AS order_count
 FROM   orders

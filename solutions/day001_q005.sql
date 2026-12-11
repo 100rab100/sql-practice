@@ -2,5 +2,6 @@
 -- Topic: SELECT basics | Database: MySQL
 
 
+
 SELECT order_id, order_date, status
 FROM   orders;

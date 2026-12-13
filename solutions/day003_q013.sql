@@ -1,5 +1,5 @@
--- Day 3 | Q14: Show the unique job_id values used in the employees table.
+-- Day 3 | Q13: Get the distinct combinations of city and country in customers.
 -- Topic: DISTINCT | Database: MySQL
 
-SELECT DISTINCT job_id
-FROM   employees;
+SELECT DISTINCT city, country
+FROM   customers;

@@ -2,6 +2,5 @@
 -- Topic: DISTINCT | Database: MySQL
 
 
-
 SELECT DISTINCT job_id
 FROM   employees;

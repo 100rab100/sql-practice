@@ -2,7 +2,6 @@
 -- Topic: AND / OR / NOT | Database: MySQL
 
 
-
 SELECT *
 FROM   employees
 WHERE  department_id = 20

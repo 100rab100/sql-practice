@@ -2,6 +2,7 @@
 -- Topic: LIKE | Database: MySQL
 
 
+
 SELECT *
 FROM   products
 WHERE  product_name LIKE '%Book%';

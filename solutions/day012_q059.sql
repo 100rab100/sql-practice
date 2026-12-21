@@ -2,6 +2,7 @@
 -- Topic: Arithmetic | Database: MySQL
 
 
+
 SELECT order_item_id,
        quantity * unit_price AS line_total
 FROM   order_items;

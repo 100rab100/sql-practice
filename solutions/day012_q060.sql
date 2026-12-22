@@ -6,6 +6,7 @@
 
 
 
+
 SELECT job_title,
        max_salary - min_salary AS salary_range
 FROM   jobs;

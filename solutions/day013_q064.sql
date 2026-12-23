@@ -2,5 +2,6 @@
 -- Topic: Concatenation | Database: MySQL
 
 
+
 SELECT CONCAT(product_name, ' costs ', price) AS product_sentence
 FROM   products;

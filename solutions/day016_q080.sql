@@ -2,6 +2,7 @@
 -- Topic: Replace / position | Database: MySQL
 
 
+
 SELECT product_id,
        LPAD(product_id, 6, '0') AS padded_id
 FROM   products;

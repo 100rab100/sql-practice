@@ -2,6 +2,7 @@
 -- Topic: Date parts | Database: MySQL
 
 
+
 SELECT order_date,
        YEAR(order_date)  AS order_year,
        MONTH(order_date) AS order_month,

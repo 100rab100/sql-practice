@@ -2,6 +2,7 @@
 -- Topic: Replace / position | Database: MySQL
 
 
+
 SELECT product_name,
        REPLACE(product_name, ' ', '_') AS product_name_underscored
 FROM   products;

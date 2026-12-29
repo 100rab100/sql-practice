@@ -2,6 +2,7 @@
 -- Topic: Date parts | Database: MySQL
 
 
+
 SELECT *
 FROM   orders
 WHERE  DAYOFWEEK(order_date) IN (1, 7);

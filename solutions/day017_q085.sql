@@ -4,6 +4,7 @@
 
 
 
+
 SELECT *
 FROM   orders
 WHERE  DAYOFWEEK(order_date) IN (1, 7);

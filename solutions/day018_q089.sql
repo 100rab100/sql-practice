@@ -2,6 +2,7 @@
 -- Topic: Date arithmetic | Database: MySQL
 
 
+
 SELECT *
 FROM   orders
 WHERE  DATEDIFF(ship_date, order_date) > 3;

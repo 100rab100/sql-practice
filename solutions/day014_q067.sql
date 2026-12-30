@@ -3,6 +3,7 @@
 
 
 
+
 SELECT product_name,
        CHAR_LENGTH(product_name) AS name_length
 FROM   products;

@@ -2,5 +2,6 @@
 -- Topic: Date formatting | Database: MySQL
 
 
+
 SELECT CURDATE() AS current_date_value,
        NOW()     AS current_timestamp_value;

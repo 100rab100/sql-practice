@@ -20,6 +20,7 @@ I am a data engineer working through a set of **600 SQL questions across 120 top
 ## Contents
 
 - [Goals](#goals)
+- [Progress](#progress)
 - [Repo structure](#repo-structure)
 - [Sample database](#sample-database)
 - [Topics covered](#topics-covered)
@@ -34,17 +35,21 @@ I am a data engineer working through a set of **600 SQL questions across 120 top
 - Learn MySQL syntax and its differences from other databases
 - Keep a visible, daily learning streak
 
+## Progress
+
+**153 of 600 questions solved.** I've finished Basics and Functions, and I'm now on Aggregation.
+
+*Last updated: 1 January 2027*
+
 ## Repo structure
 
 ```
-sql-practice-600/
+sql-practice/
 ├── README.md        # this file
 ├── TABLES.md        # all 13 sample tables with data
-├── .gitignore
-└── solutions/
-    ├── _template.sql
-    ├── day-01.sql
-    ├── day-02.sql
+└── solutions/       # one file per question
+    ├── day001_q001.sql
+    ├── day001_q002.sql
     └── ...
 ```
 
@@ -106,7 +111,9 @@ Style rules I follow:
 
 
 
-**Saurabh Patil** | Data Engineer
-[LinkedIn](https://www.linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
+## Author
+
+**Saurabh Patil** | Data Engineer and Python Developer
+[Portfolio](https://100rab100.github.io) | [LinkedIn](https://www.linkedin.com/in/100abh-patil/) | [GitHub](https://github.com/100rab100)
 
 If this helps you, leave a star on the repo.

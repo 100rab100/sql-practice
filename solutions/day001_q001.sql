@@ -1,4 +1,4 @@
--- Day 1 | Q2: Show only first_name, last_name and salary of all employees.
+-- Day 1 | Q1: Display all columns and all rows from the employees table.
 -- Topic: SELECT basics | Database: MySQL
 
 SELECT *

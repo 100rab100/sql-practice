@@ -2,5 +2,6 @@
 -- Topic: SELECT basics | Database: MySQL
 
 
+
 SELECT first_name, last_name, salary
 FROM   employees;
